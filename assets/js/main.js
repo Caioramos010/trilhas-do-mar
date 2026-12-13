@@ -54,6 +54,9 @@
       if (pr.trajeto) {
         html += '<span class="p-main"><b>' + reais(pr.trajeto) + "</b><small>" + T("preco.trajeto") + "</small></span>";
         if (pr.idaEVolta) html += '<span class="p-alt">' + T("preco.idavolta") + " <b>" + reais(pr.idaEVolta) + "</b></span>";
+      } else if (pr.comGuia) {
+        html += '<span class="p-main"><b>' + reais(pr.idaEVolta) + "</b><small>" + T("preco.semguia") + "</small></span>";
+        html += '<span class="p-alt">' + T("preco.comguia") + " <b>" + reais(pr.comGuia) + "</b></span>";
       } else {
         html += '<span class="p-main"><b>' + reais(pr.idaEVolta) + "</b><small>" + T("preco.porpessoa") + "</small></span>";
       }
@@ -238,6 +241,7 @@
     if (n) itens.push([T("map.d" + n), T("map.n" + n)]);
     if (DISTANCIAS[chave]) itens.push([DISTANCIAS[chave], T("map.rota")]);
     if (pr.trajeto)        itens.push(["R$ " + pr.trajeto, T("map.trajeto")]);
+    else if (pr.comGuia)   itens.push(["R$ " + pr.idaEVolta + " / " + pr.comGuia, T("map.idavolta")]);
     else if (pr.idaEVolta) itens.push(["R$ " + pr.idaEVolta, T("map.idavolta")]);
     return itens;
   }

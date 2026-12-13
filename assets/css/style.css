@@ -1065,20 +1065,25 @@ ul,ol{ list-style:none; padding:0; }
    O arquivo só é baixado quando a seção chega perto da tela: até lá o que
    aparece é o pôster, que pesa pouco mais de 90 KB.
    ═════════════════════════════════════════════════════════════════════════ */
-.filme{ background:var(--abyss); color:var(--on-dark); padding:var(--sec-y) 0 0; overflow:hidden; }
+.filme{ background:var(--abyss); color:var(--on-dark); padding:var(--sec-y) 0; overflow:hidden; }
 .filme-copy{ max-width:52ch; padding-bottom:clamp(1.6rem,1.2rem + 2vw,2.6rem); }
 .filme-copy h2{ font-size:var(--fs-h2); }
 .filme-copy h2 em{ color:var(--lime); }
 .filme-copy p{ margin-top:.9rem; color:var(--on-dark-soft); font-size:var(--fs-lead); }
 
 .filme-palco{
-  position:relative; margin:0; width:100%; line-height:0;
-  background:var(--deep); aspect-ratio:16/9; max-height:74vh; overflow:hidden;
+  position:relative; margin:0 auto; width:min(100% - 2.5rem, 960px); line-height:0;
+  background:var(--deep); aspect-ratio:16/9; overflow:hidden;
+  border-radius:var(--r-4); border:1px solid var(--line-dark); box-shadow:var(--sh-2);
 }
-.filme-video{ width:100%; height:100%; object-fit:cover; display:block; }
+.filme-video{ width:100%; height:100%; object-fit:cover; object-position:center; display:block; }
 
 @media (max-width:760px){
-  .filme-palco{ aspect-ratio:4/3; max-height:64vh; }
+  .filme{ padding:var(--sec-y) 0 0; }
+  .filme-palco{
+    width:100%; margin:0; aspect-ratio:4/3; max-height:64vh;
+    border-radius:0; border:0; box-shadow:none;
+  }
 }
 
 /* ══════════════════════════════════════════════════════════════════════════

@@ -55,6 +55,8 @@ window.TDM_I18N = {
     "preco.trajeto": "por trajeto, por pessoa",
     "preco.idavolta": "ida e volta:",
     "preco.porpessoa": "por pessoa · ida e volta",
+    "preco.semguia": "sem guia, por pessoa",
+    "preco.comguia": "com guia:",
     "preco.consulte": "Consulte o valor",
     "preco.consulte.sub": "resposta na hora pelo WhatsApp",
 
@@ -203,6 +205,8 @@ window.TDM_I18N = {
     "preco.trajeto": "one way, per person",
     "preco.idavolta": "round trip:",
     "preco.porpessoa": "per person · round trip",
+    "preco.semguia": "without guide, per person",
+    "preco.comguia": "with guide:",
     "preco.consulte": "Ask for the price",
     "preco.consulte.sub": "answered right away on WhatsApp",
 
@@ -351,6 +355,8 @@ window.TDM_I18N = {
     "preco.trajeto": "por trayecto, por persona",
     "preco.idavolta": "ida y vuelta:",
     "preco.porpessoa": "por persona · ida y vuelta",
+    "preco.semguia": "sin guía, por persona",
+    "preco.comguia": "con guía:",
     "preco.consulte": "Consulta el precio",
     "preco.consulte.sub": "te respondemos al momento por WhatsApp",
 

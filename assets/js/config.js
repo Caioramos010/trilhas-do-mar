@@ -22,9 +22,9 @@ window.TDM = {
        idaEVolta  = o passeio completo
      Deixe o passeio como null para a landing mostrar "Consulte pelo WhatsApp".   */
   precos: {
-    lagoinhaPantano: { trajeto: 80, idaEVolta: 160 },   // Pântano do Sul → Lagoinha do Leste
+    lagoinhaPantano: { trajeto: 80, idaEVolta: 150 },   // Pântano do Sul → Lagoinha do Leste
     tresIrmas:       { idaEVolta: 100 },                // Ilha das Três Irmãs
-    moleques:        { idaEVolta: 200 }                 // Ilhas Moleques do Sul
+    moleques:        { idaEVolta: 200, comGuia: 330 }   // Ilhas Moleques do Sul (sem guia / com guia)
   },
 
   /* ─── 3. REDES E PLATAFORMAS ─────────────────────────────────────────── */
